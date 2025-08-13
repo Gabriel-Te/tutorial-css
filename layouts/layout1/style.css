@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+  font-family: "PT Serif", serif;
+}
+
+body{
+    background-color: rgb(37, 37, 37);
+}
+
+header {
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img{
+    object-fit: contain;
+    height: 60px;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+}
+
+.division {
+    display: flex;
+    height: calc(100vh - 69px);
+}
+
+main {
+    color: azure;
+    width: 70%;
+    background-color: rgb(37, 37, 37);
+    padding: 10px;
+}
+
+aside {
+    color: azure;
+    padding: 10px;
+    width: 30%;
+    background-color: rgb(26, 26, 26);
+}
+
+footer{
+    padding: 50px;
+    background-color: azure;
+}
